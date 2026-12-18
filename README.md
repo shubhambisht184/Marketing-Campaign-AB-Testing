@@ -22,49 +22,49 @@ The analysis converts campaign data into meaningful insights that can help marke
 ### 1. Distribution of Facebook Ad Clicks and Conversions
 
 <p align="center">
-  <img src="./Visualizations/facebook_clicks_conversions_distribution.png" width="90%" alt="Facebook ad clicks and conversions distribution"/>
+  <img src="./facebook_clicks_conversions_distribution.png" width="90%" alt="Facebook ad clicks and conversions distribution"/>
 </p>
 
 ### 2. Distribution of AdWords Ad Clicks and Conversions
 
 <p align="center">
-  <img src="./Visualizations/adwords_clicks_conversions_distribution.png" width="90%" alt="AdWords ad clicks and conversions distribution"/>
+  <img src="./adwords_clicks_conversions_distribution.png" width="90%" alt="AdWords ad clicks and conversions distribution"/>
 </p>
 
 ### 3. Daily Conversion Category Comparison
 
 <p align="center">
-  <img src="./Visualizations/conversion_category_comparison.png" width="90%" alt="Daily conversion category comparison for Facebook and AdWords"/>
+  <img src="./conversion_category_comparison.png" width="90%" alt="Daily conversion category comparison for Facebook and AdWords"/>
 </p>
 
 ### 4. Relationship Between Clicks and Conversions
 
 <p align="center">
-  <img src="./Visualizations/clicks_vs_conversions_by_platform.png" width="90%" alt="Clicks versus conversions for Facebook and AdWords"/>
+  <img src="./clicks_vs_conversions_by_platform.png" width="90%" alt="Clicks versus conversions for Facebook and AdWords"/>
 </p>
 
 ### 5. Facebook Clicks vs. Predicted Conversions – Linear Regression
 
 <p align="center">
-  <img src="./Visualizations/facebook_regression_fit.png" width="90%" alt="Facebook clicks and conversions linear regression"/>
+  <img src="./facebook_regression_fit.png" width="90%" alt="Facebook clicks and conversions linear regression"/>
 </p>
 
 ### 6. Weekly Facebook Conversions
 
 <p align="center">
-  <img src="./Visualizations/weekly_facebook_conversions.png" width="90%" alt="Weekly Facebook conversions"/>
+  <img src="./weekly_facebook_conversions.png" width="90%" alt="Weekly Facebook conversions"/>
 </p>
 
 ### 7. Monthly Facebook Conversions
 
 <p align="center">
-  <img src="./Visualizations/monthly_facebook_conversions.png" width="90%" alt="Monthly Facebook conversions"/>
+  <img src="./monthly_facebook_conversions.png" width="90%" alt="Monthly Facebook conversions"/>
 </p>
 
 ### 8. Monthly Cost per Facebook Conversion
 
 <p align="center">
-  <img src="./Visualizations/monthly_cost_per_facebook_conversion.png" width="90%" alt="Monthly cost per Facebook conversion"/>
+  <img src="./monthly_cost_per_facebook_conversion.png" width="90%" alt="Monthly cost per Facebook conversion"/>
 </p>
 
 ## ❗ 3. Problem Statement
@@ -411,3 +411,4 @@ Aspiring Data Analyst | Python | SQL | Power BI | Data Analytics
 ## ⭐ 20. Feedback & Contributions
 
 If you find this project useful, feel free to explore the repository, share feedback, and suggest improvements.
+
